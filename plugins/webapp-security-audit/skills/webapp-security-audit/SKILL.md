@@ -1,7 +1,7 @@
 ---
 name: webapp-security-audit
-description: Audit de sécurité défensif d'une application web, avec correctifs sûrs qui ne cassent pas l'app. À utiliser dès que l'utilisateur veut sécuriser, auditer ou vérifier son site, SaaS, API ou app « vibe codée » (Next.js, React, Express, Supabase, Firebase, Django, Flask, Laravel…), avant une mise en production, ou quand il parle de clé API exposée, RLS, auth, XSS, CSRF, CORS, injection SQL, rate limiting, cookies, uploads, webhooks Stripe, dépendances vulnérables ou secret dans Git. Also use for "security audit", "is my app secure", "harden my app", "check for vulnerabilities", "leaked API key", even when the user only asks whether the app is ready to ship.
-argument-hint: "[chemin ou question]"
+description: Audit de sécurité défensif d'une application web, avec correctifs sûrs qui ne cassent pas l'app. À utiliser dès que l'utilisateur veut sécuriser, auditer ou vérifier son site, SaaS, API ou app « vibe codée » (Next.js, React, Express, Supabase, Firebase, Django, Flask, Laravel…), avant une mise en production, ou quand il parle de clé API exposée, RLS, auth, XSS, CSRF, CORS, injection SQL, rate limiting, cookies, uploads, webhooks Stripe, dépendances vulnérables ou secret dans Git. Aussi quand il donne le lien d'un site à tester ou à visiter comme un utilisateur. Also use for "security audit", "is my app secure", "harden my app", "check for vulnerabilities", "leaked API key", even when the user only asks whether the app is ready to ship.
+argument-hint: "[chemin, lien ou question]"
 hooks:
   PreToolUse:
     - matcher: "Bash"
@@ -27,6 +27,8 @@ But : trouver les vraies failles, les expliquer simplement, puis proposer des co
 **Dire ce qui n'a pas été vérifié.** Ne conclus jamais « l'app est sécurisée ». Dis ce qui a été contrôlé, comment, et ce qui reste.
 
 ## Déroulé
+
+**L'utilisateur ne donne qu'un lien ?** Suis `references/visiteur.md` : visite du site comme une personne ordinaire, puis vérification passive s'il confirme que le site est à lui. Les étapes ci-dessous demandent le code.
 
 ### 1. Cadrer
 Déduis du code : technologies, hébergeur, base, authentification, paiement, présence de tests. Ne demande que ce qui change la suite : l'app est-elle déjà en ligne avec de vrais utilisateurs ? Le site public peut-il être vérifié passivement ?

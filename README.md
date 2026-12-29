@@ -21,6 +21,12 @@ Ouvre ton projet dans Claude Code et demande par exemple :
 
 ou lance `/webapp-security-audit:webapp-security-audit`. Claude analyse, te remet un rapport, et **attend ton accord** avant de modifier quoi que ce soit.
 
+Sans le code, donne simplement un lien :
+
+> Teste ce site comme un utilisateur : https://monsite.fr
+
+Claude visite les pages, essaie les boutons, le mobile et les langues, sans envoyer de formulaire. Un outil de navigateur (Claude in Chrome, par exemple) donne de bien meilleurs résultats. La vérification de sécurité du site demande ensuite ta confirmation qu'il est à toi.
+
 Les scripts marchent aussi seuls, par exemple dans une CI (`--fail-on critical`) :
 
 ```bash
