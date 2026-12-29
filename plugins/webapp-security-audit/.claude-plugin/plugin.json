@@ -1,0 +1,7 @@
+{
+  "name": "webapp-security-audit",
+  "description": "Audit de sécurité non destructif des apps web (y compris vibe codées) et correctifs qui ne cassent rien",
+  "author": { "name": "Caramelo3" },
+  "license": "MIT",
+  "keywords": ["security", "audit", "owasp", "vibe-coding", "supabase", "nextjs"]
+}

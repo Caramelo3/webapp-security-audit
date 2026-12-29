@@ -1,0 +1,12 @@
+{
+  "name": "webapp-security",
+  "description": "Audit de sécurité défensif pour applications web",
+  "owner": { "name": "Caramelo3" },
+  "plugins": [
+    {
+      "name": "webapp-security-audit",
+      "source": "./plugins/webapp-security-audit",
+      "description": "Audit de sécurité non destructif des apps web et correctifs qui ne cassent rien"
+    }
+  ]
+}
